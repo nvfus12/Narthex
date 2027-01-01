@@ -4,7 +4,7 @@ Dự án: bộ tài liệu kỹ thuật hướng dẫn chi tiết, ở cấp đ�
 
 ## Quyết định đã chốt (với chủ dự án)
 
-- **Hướng C:** tài liệu công khai cho cộng đồng tiếng Việt. Chia thành nhiều "quyển" theo vai trò (ví dụ: Nền tảng, Huấn luyện, Hạ tầng, Vận hành), mỗi quyển đọc độc lập được.
+- **Mục đích:** tài liệu công khai cho cộng đồng tiếng Việt. Chia thành 10 "quyển" theo vai trò (xem `outline.md`), mỗi quyển đọc độc lập được.
 - **Độ sâu:** sâu và chi tiết nhất ở mọi phần, gồm cả quy mô rất lớn. Ngân sách và phần cứng không phải giới hạn của nội dung.
 - **Mức nền người đọc:** đã học xong Deep Learning Specialization (Andrew Ng). Coi là đã biết: backprop, khởi tạo, regularization, Adam, batch norm, chiến lược dự án ML, CNN, RNN/LSTM, word embedding, attention và Transformer mức giới thiệu. Không viết lại các phần này. Trang khóa học ghi khóa dùng "Python and TensorFlow" (đã chuyển sang TensorFlow 2) và không nhắc đến NumPy (nguồn [1] trong `outline.md`, kiểm chứng 2026-12-31). Vì vậy cần một chương chuyển tiếp sang PyTorch (chương 0.3).
 - **Ba track quy mô.** Mỗi chương ghi rõ áp dụng cho track nào:
