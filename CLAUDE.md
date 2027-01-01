@@ -14,7 +14,8 @@ Dự án: bộ tài liệu kỹ thuật hướng dẫn chi tiết, ở cấp đ�
 
 ## Công bố và giấy phép (chốt ngày 2027-01-01)
 
-- Dự án sẽ công bố public trên GitHub. Chưa tạo repo; chỉ tạo hoặc đẩy lên khi chủ dự án xác nhận.
+- Repo public: https://github.com/nvfus12/Narthex (nhánh `main`, tạo ngày 2027-01-01). Chỉ push khi chủ dự án xác nhận.
+- Git trong repo này dùng tên "Phu Nguyen" và email noreply của GitHub (cấu hình local của repo). Commit không thêm dòng `Co-Authored-By` của Claude (chủ dự án quyết định ngày 2027-01-01).
 - Định vị: "Sổ tay xây dựng LLM từ đầu đến cuối bằng tiếng Việt, ở cấp độ thực thi. Mọi dữ kiện đều có nguồn đã kiểm chứng." Chi tiết trong `README.md`.
 - Giấy phép (phương án A, chủ dự án muốn người khác dùng tự do, kể cả thương mại, chỉ cần ghi công):
   - Văn bản tài liệu: CC BY 4.0, trong `LICENSE`
@@ -74,7 +75,7 @@ Có một repo code đi kèm xuyên suốt; mỗi chương ứng với một tag
   - Tìm kiếm web cho tài liệu chính thức
 - MCP server riêng của plugin huggingface-skills và của plugin OpenAlex vẫn báo "cần đăng nhập" (`/mcp`). Không ảnh hưởng, vì các connector tương ứng đã hoạt động.
 - Đã tắt cho dự án này: plugin `engineering` và `cowork-plugin-management`. Giữ `superpowers` cho repo code.
-- Máy cục bộ: Git, Python 3.13, GPU RTX 5060 Laptop 8 GB. Chạy kiểm thử được code T1; code T2/T3 dựa vào tài liệu đã công bố. Chưa có `gh` (chỉ cần khi công bố lên GitHub).
+- Máy cục bộ: Git, Python 3.13, GPU RTX 5060 Laptop 8 GB. Chạy kiểm thử được code T1; code T2/T3 dựa vào tài liệu đã công bố. Đã cài `gh` (GitHub CLI), đăng nhập tài khoản `nvfus12`. Nếu shell chưa nhận PATH thì gọi bằng đường dẫn đầy đủ `C:\Program Files\GitHub CLI\gh.exe`.
 
 ## Bước tiếp theo
 
